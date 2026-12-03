@@ -1,1 +1,1 @@
-# RX-5700-XT-160-Watt-
+# RX-5700 XT Undervolt
